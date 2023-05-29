@@ -2,10 +2,12 @@ Bienvenido a nuestra wiki, aqui te explicaremos nuestro proyecto con más detall
 
 
 
+
 Introducción. El menú:
 _______________________________________________________________________________________________________________________________________________________
 
 Nada más iniciar nuestro programa te encontrarás con el menú, el cual te muestra varias opciones para marcar. Estas opciones se marcan con los números del 1 al 7, para seleccionar una solo tienes que marcar el número de la opcion y pulsar enter. Recuerda que siempre que estes en el menú puedes finalizar el programa pulsando la tecla 8. 
+
 
 
 
