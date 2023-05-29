@@ -24,6 +24,7 @@ Como su nombre indica, seleccionando esta opcion el programa te ofrecerá dos op
 
 
 Tercera Opción. Análisis de Datos:
+_______________________________________________________________________________________________________________________________________________________
 
 Si seleccionamos esta opción, el programa nos mostrará en pantalla otras 2 opciones, una de calcular los máximos y otra de calcular los mínimos. Después de seleccionar una de estas dos nos mostrará otras 4 opciones, que nos preguntan de qué forma queremos buscar los máximos y los mínimos: 
 En la primera opción calculamos los máximos y los mínimos de la produccion máxima total, y te muestra cual ha sido el máximo o el mínimo total de todos los grupos y todas las fechas de la generacion de energía del 2019 al 2022.
