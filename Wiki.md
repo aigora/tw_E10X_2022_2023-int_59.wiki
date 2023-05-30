@@ -56,7 +56,8 @@ ________________________________________________________________________________
 En este apartado podrás comparar la generación de un cierto tipo de energía, pudiendo elegir esta. Además, puedes elegir si comparar por meses o por la energía total anual. Si eliges la primera opción introduciendo "1", te mostrará todos los tipos de generación y deberás escoger entre una introduciendo un número del 1 al 18. Una vez elegido un tipo de fuente de energía, te mostrará los meses ordenados de mayor generación a menor generación de los 48 meses almacenados de los años 2019, 2020, 2021 y 2022. En el caso que eligieras la opción de comparar la energía total anual de un cierto tipo energía, pasará lo mismo que el caso anterior pero en vez de aparecer los meses, aparecerán los años ordenados de mayor a menor generación. Aparte de estás opciones, tendría que haber algunas otras para por ejemplo poder comparar los meses que tu quisieras del tipo de energía que quisieras, pudiendo comparar meses de distintas tecnologías; sin embargo, por un falta de tiempo no ha sido posible.
 
 Observación:
-Para esta funcionalidad se ha creado la función "void ordenar_mayor_menor(double datos[], int tam_vector)", que a ordena de mayor a menor los datos de un vector dado. Dicha función solo funciona en el caso de que en el vector no esté repetido ningún valor. Para que pudieran repetirse valores su código sería más complejo y como entre los distintos meses no se repite ningún valor nos serviría tal y como está.
+Para esta funcionalidad se ha creado la función "void ordenar_mayor_menor(double datos[], int tam_vector)", que a ordena de mayor a menor los datos de un vector dado. Dicha función solo funciona en el caso de que en el vector no esté repetido ningún valor. Para que pudieran repetirse valores su código sería más complejo y como entre los distintos meses no se repite ningún valor nos serviría tal y como está. Además de esta función hay más partes en el código que se aprovechan de que los datos no se se repiten para utilizar código un poco más simple.
+
 
 
 _________________________________________________________________________________________________________________________________________________________
@@ -87,3 +88,4 @@ El código del programa está estructurado según las normas de programación: p
 Muchas funciones creadas se utilizan introduciendo un vector de datos y el tamaño del vector, por lo que para todo el manejo de datos se utilizan vectores.
 
 Toda la información de los ficheros leídos por el programa se almacena en una variable-estructura, donde todos los datos de generación son almacenados en una matriz 4x12, en la cual los datos de organizan en filas y columnas; donde en cada fila se almacenan los datos de cada año (2019,2020,2021,2022) y cada columna es un mes (enero, febrero,..., diciembre).
+
