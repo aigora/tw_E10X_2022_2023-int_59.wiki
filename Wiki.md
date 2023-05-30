@@ -7,6 +7,8 @@ ________________________________________________________________________________
 
 Nada más iniciar nuestro programa te encontrarás con el menú, el cual te muestra varias opciones para marcar. Estas opciones se marcan con los números del 1 al 7, para seleccionar una solo tienes que marcar el número de la opción y pulsar "enter". Recuerda que siempre que estés en el menú puedes finalizar el programa pulsando la tecla 8. 
 
+Observación:
+El menú está dentro de un bucle que solo se rompe al introducir un 8, que es la opción de finalizar el programa. Todas las acciones que realices dentro del programa siempre te llevarán al menú (a excepción de la acción salir del menú, obviamente).
 
 
 
@@ -41,3 +43,41 @@ Esta opción nos dará la posibilidad de mostrar los datos de los ficheros a tra
 En la primera opción (“Diagrama de barras por meses de 1 año”), tendremos que seleccionar el año deseado, y el programa nos mostrará un diagrama con los 12 meses que componen el año seleccionado, y una barra de asteriscos en cada uno de ellos, que representará la energía producida en total en cada uno de esos meses. 
 En la segunda opción (“Diagrama de los tipos de energía en 1 mes”), tendremos que elegir el mes deseado, acompañado del año al que pertenece dicho mes. De esta forma, el programa nos mostrará el diagrama con todos los tipos de energías, y una barra de asteriscos en cada uno de ellos, que representará la energía producida por cada uno de los tipos en el mes seleccionado.
 En la tercera (“Diagrama de los 4 años”), y última opción de esta funcionalidad, el programa nos mostrará un diagrama con los cuatro años de los cuales disponemos de los datos, y una barra de asteriscos en cada uno de ellos, que representará la energía total producida por todos los tipos de energías durante cada año.
+
+
+
+Quinta opción. Comparación de datos:
+_________________________________________________________________________________________________________________________________________________________
+
+En este apartado podrás comparar la generación de un cierto tipo de energía, pudiendo elegir esta. Además, puedes elegir si comparar por meses o por la energía total anual. Si eliges la primera opción introduciendo "1", te mostrará todos los tipos de generación y deberás escoger entre una introduciendo un número del 1 al 18. Una vez elegido un tipo de fuente de energía, te mostrará los meses ordenados de mayor generación a menor generación de los 48 meses almacenados de los años 2019, 2020, 2021 y 2022. En el caso que eligieras la opción de comparar la energía total anual de un cierto tipo energía, pasará lo mismo que el caso anterior pero en vez de aparecer los meses, aparecerán los años ordenados de mayor a menor generación. Aparte de estás opciones, tendría que haber algunas otras para por ejemplo poder comparar los meses que tu quisieras del tipo de energía que quisieras, pudiendo comparar meses de distintas tecnologías; sin embargo, por un falta de tiempo no ha sido posible.
+
+Observación:
+Para esta funcionalidad se ha creado la función "void ordenar_mayor_menor(double datos[], int tam_vector)", que a ordena de mayor a menor los datos de un vector dado. Dicha función solo funciona en el caso de que en el vector no esté repetido ningún valor. Para que pudieran repetirse valores su código sería más complejo y como entre los distintos meses no se repite ningún valor nos serviría tal y como está.
+
+
+
+Sexta opción:
+_________________________________________________________________________________________________________________________________________________________
+
+Está opción permite al usuario poder crear un fichero con los datos estadísticos de cada tipo de tecnología de generación, teniendo en cuenta todos los meses de todos los años almacenados, el fichero creado tiene de nombre "fichero_de_soluciones". Además, una segunda opción posible es poder crear un fichero añadiendo la información de generación de un cierto tipo de energía por meses de un año no almacenado; los datos se guardan en el documento de texto "fichero_de_soluciones_usuario".
+
+
+
+Séptima opción:
+_________________________________________________________________________________________________________________________________________________________
+
+En esta opción el usuario tiene la posibilidad de introducir la información de generación por meses y el programa calcula ciertos datos estadísticos de la información que has aportado.
+
+
+
+
+
+
+
+Información del código:
+_________________________________________________________________________________________________________________________________________________________
+
+El código del programa está estructurado según las normas de programación: primero se declaran las librerías, después las estructuras, las funciones, detrás va la función main, y después todo el código de las funciones declaradas al principio.
+Muchas funciones creadas se utilizan introduciendo un vector de datos y el tamaño del vector, por lo que para todo el manejo de datos se utilizan vectores.
+
+Toda la información de los ficheros leídos por el programa se almacena en una variable-estructura, donde todos los datos de generación son almacenados en una matriz 4x12, en la cual los datos de organizan en filas y columnas; donde en cada fila se almacenan los datos de cada año (2019,2020,2021,2022) y cada columna es un mes (enero, febrero,..., diciembre).
