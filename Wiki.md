@@ -10,20 +10,22 @@ Nada más iniciar nuestro programa te encontrarás con el menú, el cual te mues
 Observación:
 El menú está dentro de un bucle que solo se rompe al introducir un 8, que es la opción de finalizar el programa. Todas las acciones que realices dentro del programa siempre te llevarán al menú (a excepción de la acción salir del menú, obviamente).
 
-
+_________________________________________________________________________________________________________________________________________________________
 
 Primera Opción. Consultar Datos:
-_______________________________________________________________________________________________________________________________________________________
+_________________________________________________________________________________________________________________________________________________________
 
 Al seleccionar esta opción te aparecerán todos los tipos de energías enumeradas del 1 al 18. Para ver un ver los datos del tipo de energía que quieras solo tienes que marcar el número que la corresponde, inmediatamente después de hacerlo te mostrará el nombre del tipo de energía y los datos que ha registrado a lo largo de los meses. Luego te devolverá al menú principal.
 
 
+_________________________________________________________________________________________________________________________________________________________
 
 Segunda Opción. Cálculos estadísticos:
 _______________________________________________________________________________________________________________________________________________________
 
 Como su nombre indica, seleccionando esta opción el programa te ofrecerá dos opciones: Calcular la media de un grupo de energías, o calcular la varianza y desviación típica, estas últimas tienen más variedad de opciones, dependiendo de cómo quieras calcularlas. Al seleccionar el calculo de la varianza y desviación típica te aparecerán 2 opciones más, dependiendo, como dije, de cómo las quieras calcular: Con la primera opción el usuario podrá calcular la varianza y desviación típica de un grupo de energías entero que él seleccione, con la segunda opción podrás calcular la varianza y desviación típica de los meses que el usuario haya seleccionado, aclarándo previamente el número de meses que desea incluir en los cálculos.
 
+_________________________________________________________________________________________________________________________________________________________
 
 Tercera Opción. Análisis de Datos:
 _______________________________________________________________________________________________________________________________________________________
@@ -35,6 +37,7 @@ En la segunda opción busca los máximos y los mínimos de la generacion de los 
 En la tercera opción busca los máximos y los mínimos de un grupo de energías que selecciona el usuario.
 En la cuarta opción el usuario teclea los datos entre los que quiere que se busque los máximos y los mínimos, es decir que en la cuarta opción se personaliza complétamente los datos sobre los que se van a buscar los máximos o mínimos.
 
+_________________________________________________________________________________________________________________________________________________________
 
 Cuarta Opción. Diagramas de barras:
 _________________________________________________________________________________________________________________________________________________________
@@ -45,6 +48,7 @@ En la segunda opción (“Diagrama de los tipos de energía en 1 mes”), tendre
 En la tercera (“Diagrama de los 4 años”), y última opción de esta funcionalidad, el programa nos mostrará un diagrama con los cuatro años de los cuales disponemos de los datos, y una barra de asteriscos en cada uno de ellos, que representará la energía total producida por todos los tipos de energías durante cada año.
 
 
+_________________________________________________________________________________________________________________________________________________________
 
 Quinta opción. Comparación de datos:
 _________________________________________________________________________________________________________________________________________________________
@@ -55,6 +59,7 @@ Observación:
 Para esta funcionalidad se ha creado la función "void ordenar_mayor_menor(double datos[], int tam_vector)", que a ordena de mayor a menor los datos de un vector dado. Dicha función solo funciona en el caso de que en el vector no esté repetido ningún valor. Para que pudieran repetirse valores su código sería más complejo y como entre los distintos meses no se repite ningún valor nos serviría tal y como está.
 
 
+_________________________________________________________________________________________________________________________________________________________
 
 Sexta opción:
 _________________________________________________________________________________________________________________________________________________________
@@ -62,6 +67,7 @@ ________________________________________________________________________________
 Está opción permite al usuario poder crear un fichero con los datos estadísticos de cada tipo de tecnología de generación, teniendo en cuenta todos los meses de todos los años almacenados, el fichero creado tiene de nombre "fichero_de_soluciones". Además, una segunda opción posible es poder crear un fichero añadiendo la información de generación de un cierto tipo de energía por meses de un año no almacenado; los datos se guardan en el documento de texto "fichero_de_soluciones_usuario".
 
 
+_________________________________________________________________________________________________________________________________________________________
 
 Séptima opción:
 _________________________________________________________________________________________________________________________________________________________
@@ -72,7 +78,7 @@ En esta opción el usuario tiene la posibilidad de introducir la información de
 
 
 
-
+_________________________________________________________________________________________________________________________________________________________
 
 Información del código:
 _________________________________________________________________________________________________________________________________________________________
